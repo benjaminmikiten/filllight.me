@@ -13,7 +13,7 @@ It's one static `index.html` with no build step. Color temperature is converted 
 
 ## Deploying
 
-Served by GitHub Pages straight from the root of the `develop` branch. Push to `develop` and it's live.
+Served by GitHub Pages straight from the root of the `main` branch. Push to `main` and it's live.
 
 ## Local
 
